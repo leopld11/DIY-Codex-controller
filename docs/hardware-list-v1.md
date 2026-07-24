@@ -22,7 +22,6 @@ The first version does not include a custom PCB, battery, charging circuit or un
 
 - 1× 2U keycap  
   Large keycap for the push-to-talk button.
-
 - 1× 2U stabilizer  
   Keeps the large push-to-talk keycap stable.
 
